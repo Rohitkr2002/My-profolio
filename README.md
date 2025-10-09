@@ -12,9 +12,9 @@ I enjoy creating projects that solve real-world problems and enhance my technica
 ---
 
 ## 🛠️ Skills
-- **Programming Languages:** Python, JavaScript, SQL  
+- **Programming Languages:** Python, JavaScript, SQL , OOP, DBMS
 - **Front-End:** HTML, CSS, Tailwind CSS, Tkinter  
-- **Data Analysis & Visualization:** Pandas, Matplotlib, Chart.js  
+- **Data Analysis & Visualization:** Pandas, Nump, Matplotlib, Chart.js  
 - **Tools & Platforms:** VS Code, Git, GitHub  
 
 ---
