@@ -1,44 +1,102 @@
 # Rohit Kumar Singh - Personal Portfolio
 
-Welcome to my personal portfolio! This repository showcases my **projects, skills, and achievements** as a Python programmer, Front-End Developer, and aspiring Data Analyst.  
+### 1. Blood Bank Management System
+
+#### Objective
+
+To develop a blood bank management application that helps manage donor records and monitor blood stock efficiently.
+
+#### Tools Used
+
+* Python
+* Tkinter
+* Matplotlib
+
+#### Key Features
+
+* Add, update, and delete donor information
+* Blood stock visualization using charts
+* Input validation and user-friendly interface
+* Dynamic data management
+
+#### Business Impact
+
+Helps blood banks maintain organized donor records and track blood availability more effectively.
 
 ---
 
-## 👨‍💻 About Me
-Hi! I’m **Rohit Kumar Singh**, a B.Tech student in **Electronics and Communication Engineering**.  
-I have experience in **Python programming, Front-End Development (HTML, CSS, JavaScript)**, and I am learning **Data Analysis**.  
-I enjoy creating projects that solve real-world problems and enhance my technical skills.  
+### 2. Smart To-Do List
+
+#### Objective
+
+To create a productivity-focused task management application for organizing daily activities.
+
+#### Tools Used
+
+* HTML
+* CSS
+* JavaScript
+* Chart.js
+
+#### Key Features
+
+* Priority-based task management
+* Voice command support
+* Time tracking functionality
+* Task completion statistics
+
+#### Business Impact
+
+Improves personal productivity and helps users manage tasks efficiently.
 
 ---
 
-## 🛠️ Skills
-- **Programming Languages:** Python, JavaScript, SQL , OOP, DBMS
-- **Front-End:** HTML, CSS, Tailwind CSS, Tkinter  
-- **Data Analysis & Visualization:** Pandas, Nump, Matplotlib, Chart.js  
-- **Tools & Platforms:** VS Code, Git, GitHub  
+### 3. Student Grade Management System
+
+#### Objective
+
+To simplify student performance tracking and grade management.
+
+#### Tools Used
+
+* Python
+* Tkinter
+
+#### Key Features
+
+* Student record management
+* Automatic grade calculation
+* Performance tracking
+* Graphical user interface
+
+#### Business Impact
+
+Reduces manual effort in academic record management and improves accuracy.
 
 ---
 
-## 📁 Projects
+### 4. Portfolio Website
 
-### 1. **Blood Bank Management System**
-- GUI-based application using **Python and Tkinter**  
-- Add and manage donor details, visualize blood stock using **Matplotlib**  
-- Features input validation, dynamic tables, and a user-friendly interface  
+#### Objective
 
-### 2. **Smart To-Do List**
-- Web app using **HTML, CSS, JavaScript, Chart.js**  
-- Task management with **priority filters, time tracking, voice commands, and statistics**  
+To showcase technical skills, projects, and achievements through a professional online portfolio.
 
-### 3. **Student Grade Management System**
-- Python project to **manage student grades** and calculate performance  
-- Includes GUI version using **Tkinter**  
+#### Tools Used
 
-### 4. **Portfolio Website**
-- Personal portfolio using **HTML, CSS, and JavaScript**  
-- Showcases projects, experience, and skills with interactive design  
+* HTML
+* CSS
+* JavaScript
 
-*(More projects can be explored in the `Projects` folder)*
+#### Key Features
+
+* Responsive design
+* Interactive user interface
+* Project showcase section
+* Contact information integration
+
+#### Business Impact
+
+Creates a strong professional online presence for recruiters and potential employers.
 
 ---
 
